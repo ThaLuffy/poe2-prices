@@ -2,7 +2,7 @@
 # ValueFilter for Path of Exile 2  —  loot hierarchy by live market value, not rarity
 #===============================================================================================================
 # Generator:  ValueFilter v0.1.0
-# Version:    0.1.0-20261220.1927   (generated 2026-12-20 19:27 UTC — this string also goes in the filter's Version field)
+# Version:    0.1.0-20261220.1938   (generated 2026-12-20 19:38 UTC — this string also goes in the filter's Version field)
 # Economy:    Conquerors of Wraeclast (conquerors) · 1 Divine = 352.9 Exalted (poe2scout, live at generation)
 # Strictness: soft (NeverSink 0-SOFT)
 # Re-ranked:  currency, currency->catalysts, currency->emotions, currency->essence, currency->omen, fragments->generic, sockets->general, gems->lineage, xenotiering, uniques
