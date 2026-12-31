@@ -2,8 +2,8 @@
 # ValueFilter for Path of Exile 2  —  loot hierarchy by live market value, not rarity
 #===============================================================================================================
 # Generator:  ValueFilter v0.1.0
-# Version:    0.1.0-20261231.0640   (generated 2026-12-31 06:40 UTC — this string also goes in the filter's Version field)
-# Economy:    Conquerors of Wraeclast (conquerors) · 1 Divine = 340.7 Exalted (poe2scout, live at generation)
+# Version:    0.1.0-20261231.1040   (generated 2026-12-31 10:40 UTC — this string also goes in the filter's Version field)
+# Economy:    Conquerors of Wraeclast (conquerors) · 1 Divine = 344.0 Exalted (poe2scout, live at generation)
 # Strictness: strict (NeverSink 3-STRICT)
 # Re-ranked:  currency, currency->catalysts, currency->emotions, currency->essence, currency->omen, fragments->generic, sockets->general, gems->lineage, xenotiering, uniques
 #
@@ -2413,7 +2413,7 @@ Hide # $type->hidelayer $tier->raresendgame
 #===============================================================================================================
 
 Show # $type->xenotiering $tier->s !apex_stier
-	BaseType == "Auric Gold" "Eternal Gold" "Mark of Silas" "Sovereign Iron" "Undying Hide"
+	BaseType == "Auric Gold" "Bloodvial of Eldra" "Eternal Gold" "Mark of Silas" "Sovereign Iron" "Undying Hide"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 60 60 255
@@ -2423,7 +2423,7 @@ Show # $type->xenotiering $tier->s !apex_stier
 	MinimapIcon 0 Red Circle
 
 Show # %H8 $type->xenotiering $tier->a !xeno_a
-	BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Sevira" "Incurable Hide" "Raw Bloodstone" "Sanguar Oil" "Sanguine Iron"
+	BaseType == "Bloodvial of Komaki" "Bloodvial of Sevira" "Incurable Hide" "Raw Bloodstone" "Sanguar Oil" "Sanguine Iron"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -2442,19 +2442,21 @@ Show # %H7 $type->xenotiering $tier->b !xeno_b
 	MinimapIcon 1 Yellow Circle
 
 Show # %H6 $type->xenotiering $tier->c !xeno_c
-	BaseType == "Sanguar Thread" "Scarlet Hide"
+	BaseType == "Crimson Iron" "Sanguar Thread" "Scarlet Hide"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
 	SetBackgroundColor 4 42 40 255
 	MinimapIcon 2 Cyan Circle
 
-Show # %H5 $type->xenotiering $tier->d !xeno_d
-	BaseType == "Crimson Iron"
-	SetFontSize 32
-	SetTextColor 205 205 205 255
-	SetBorderColor 130 130 130 255
-	SetBackgroundColor 26 26 26 255
+#Show # %H5 $type->xenotiering $tier->d !xeno_d
+#	BaseType == "Crimson Iron"
+#	SetFontSize 40
+#	SetTextColor 180 215 248 255
+#	SetBorderColor 180 215 248 255
+#	PlayAlertSound 2 300
+#	PlayEffect Yellow Temp
+#	MinimapIcon 2 White UpsideDownHouse
 
 #Show # %H5 $type->xenotiering $tier->e !xeno_e
 #	SetFontSize 38
@@ -2566,7 +2568,7 @@ Show # $type->sockets->general $tier->s !apex_stier
 
 Show # %H8 $type->sockets->general $tier->a !currency_a
 	Class == "Augment"
-	BaseType == "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Inoculation" "Cadigan's Epiphany" "Carved Cunning" "Carved Mischief" "Charging Rune" "Citaqualotl's Thesis" "Farrul's Rune of the Chase" "Fox Idol" "Greater Rune of Nobility" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of the Sycophant" "Iron Rune" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Kolr's Hunt" "Kurgal's Gaze" "Masterwork Rune" "Medved's Tending" "Rabbit Idol" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Zalatl" "Soul Core of Zantipi" "Uhtred's Sidereus" "Vorana's Carnage" "Xopec's Soul Core of Power"
+	BaseType == "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Inoculation" "Cadigan's Epiphany" "Carved Cunning" "Carved Mischief" "Charging Rune" "Citaqualotl's Thesis" "Farrul's Rune of the Chase" "Fox Idol" "Greater Rune of Nobility" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of the Martyr" "Idol of the Sycophant" "Iron Rune" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Kolr's Hunt" "Kurgal's Gaze" "Masterwork Rune" "Medved's Tending" "Rabbit Idol" "Rune of Foundations" "Rune of Renown" "Saqawal's Rune of the Sky" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Zalatl" "Soul Core of Zantipi" "Uhtred's Sidereus" "Vorana's Carnage" "Xopec's Soul Core of Power"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -2577,7 +2579,7 @@ Show # %H8 $type->sockets->general $tier->a !currency_a
 
 Show # %H7 $type->sockets->general $tier->b !currency_b
 	Class == "Augment"
-	BaseType == "Adept Rune" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Retaliation" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atmohua's Soul Core of Retreat" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Body Rune" "Breath of Aldur" "Citaqualotl's Soul Core of Foulness" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Glacial Rune" "Greater Robust Rune" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Eramir" "Idol of Grold" "Idol of Kraityn" "Idol of Oak" "Idol of Silk" "Idol of the Martyr" "Idol of Thruldana" "Inspiration Rune" "Ire of Aldur" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Snares" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Ward Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Liberation" "Rune of Reach" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vitality" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Snake Idol" "Soul Core of Opiloti" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Stoat Idol" "Storm Rune" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Ward Rune" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Symbiosis" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
+	BaseType == "Adept Rune" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atmohua's Soul Core of Retreat" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Body Rune" "Breath of Aldur" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Glacial Rune" "Greater Charging Rune" "Greater Robust Rune" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Eramir" "Idol of Grold" "Idol of Kraityn" "Idol of Oak" "Idol of Silk" "Idol of the Pharisee" "Idol of Thruldana" "Idol of Yeena" "Inspiration Rune" "Ire of Aldur" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Snares" "Lady Hestra's Rune of Winter" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Ward Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Liberation" "Rune of Reach" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vitality" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Snake Idol" "Soul Core of Opiloti" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Stoat Idol" "Storm Rune" "Tacati's Soul Core of Affliction" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Ward Rune" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -2587,7 +2589,7 @@ Show # %H7 $type->sockets->general $tier->b !currency_b
 
 Show # %H6 $type->sockets->general $tier->c !currency_c
 	Class == "Augment"
-	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Extraction" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Shattering" "Cat Idol" "Cholotl's Soul Core of War" "Craiceann's Rune of Recovery" "Desert Rune" "Greater Adept Rune" "Greater Body Rune" "Greater Charging Rune" "Greater Iron Rune" "Greater Rebirth Rune" "Greater Resolve Rune" "Idol of the Pharisee" "Idol of Yeena" "Lady Hestra's Rune of Winter" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune" "Lesser Storm Rune" "Mind Rune" "Rune of Vital Flame" "Stag Idol" "Stone Rune" "Thane Myrk's Rune of Summer" "Warding Rune of Courage" "Warding Rune of Obsession" "Warding Rune of Salvaging" "Warding Rune of Stability" "Wolf Idol"
+	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Extraction" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Cat Idol" "Craiceann's Rune of Recovery" "Desert Rune" "Greater Adept Rune" "Greater Body Rune" "Greater Iron Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Resolve Rune" "Jiquani's Soul Core of Targeting" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Rebirth Rune" "Lesser Stone Rune" "Lesser Storm Rune" "Mind Rune" "Rune of Vital Flame" "Stag Idol" "Stone Rune" "Thane Girt's Rune of Wildness" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Obsession" "Warding Rune of Salvaging" "Wolf Idol"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
@@ -2596,7 +2598,7 @@ Show # %H6 $type->sockets->general $tier->c !currency_c
 
 Show # %H5 $type->sockets->general $tier->d !currency_d
 	Class == "Augment"
-	BaseType == "Ancient Rune of Blades" "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Stone Rune" "Greater Storm Rune"
+	BaseType == "Ancient Rune of Blades" "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Stone Rune" "Greater Storm Rune" "Lesser Mind Rune"
 	SetFontSize 32
 	SetTextColor 205 205 205 255
 	SetBorderColor 130 130 130 255
@@ -2829,7 +2831,7 @@ Show # $type->gems->lineage $tier->s !apex_stier
 
 Show # %H8 $type->gems->lineage $tier->a !uniques_a
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Arbiter's Reach" "Atziri's Allure" "Atziri's Call" "Breachlord's Amalgam" "Doedre's Undoing" "Dominus' Grasp" "Dreamer's Knell" "Esh's Prowess" "Garukhan's Resolve" "Greatwolf's Bane" "Hayoxi's Fulmination" "Innocence's Ambition" "Ixchel's Torment" "Kaom's Madness" "Meginord's Pride" "Prototype Seventeen" "Sevira's Devotion" "Sin's Lament" "Sione's Temper" "Styrn's Ferocity" "Styrn's Mountain" "Tecrod's Revenge" "Trickster's Shard" "Uhtred's Constellation" "Uhtred's Rite" "Xibaqua's Rending" "Zarokh's Refrain" "Zarokh's Revolt"
+	BaseType == "Arbiter's Reach" "Atziri's Allure" "Atziri's Call" "Breachlord's Amalgam" "Doedre's Undoing" "Dominus' Grasp" "Dreamer's Knell" "Esh's Prowess" "Garukhan's Resolve" "Greatwolf's Bane" "Hayoxi's Fulmination" "Innocence's Ambition" "Ixchel's Torment" "Kaom's Madness" "Meginord's Pride" "Olroth's Hubris" "Prototype Seventeen" "Sevira's Devotion" "Sin's Lament" "Sione's Temper" "Styrn's Ferocity" "Styrn's Mountain" "Tecrod's Revenge" "Trickster's Shard" "Uhtred's Constellation" "Uhtred's Rite" "Xibaqua's Rending" "Zarokh's Refrain" "Zarokh's Revolt"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -2840,7 +2842,7 @@ Show # %H8 $type->gems->lineage $tier->a !uniques_a
 
 Show # %H7 $type->gems->lineage $tier->b !uniques_x
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Arakaali's Lust" "Atziri's Impatience" "Cirel's Cultivation" "Daresso's Passion" "Darktongue's Reproach" "Einhar's Beastrite" "Eonyr's Thunder" "Guatelitzi's Ablation" "Kalisa's Crescendo" "Kulemak's Dominion" "Morgana's Tempest" "Oisín's Oath" "Olroth's Conviction" "Olroth's Hubris" "Paquate's Pact" "Ratha's Assault" "Romira's Requital" "Sevira's Malice" "Solerai's Spite" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tawhoa's Tending" "Tul's Avalanche" "Uruk's Smelting" "Varashta's Blessing" "Vruun's Inevitability"
+	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Atziri's Impatience" "Cirel's Cultivation" "Daresso's Passion" "Darktongue's Reproach" "Einhar's Beastrite" "Eonyr's Thunder" "Guatelitzi's Ablation" "Kalisa's Crescendo" "Kulemak's Dominion" "Morgana's Tempest" "Oisín's Oath" "Olroth's Conviction" "Paquate's Pact" "Ratha's Assault" "Sevira's Malice" "Solerai's Spite" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tawhoa's Tending" "Tul's Avalanche" "Uruk's Smelting" "Varashta's Blessing" "Vruun's Inevitability"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -2850,7 +2852,7 @@ Show # %H7 $type->gems->lineage $tier->b !uniques_x
 
 Show # %H6 $type->gems->lineage $tier->c !uniques_b
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Arjun's Medal" "Bhatair's Vengeance" "Helbrym's Hide" "Kurgal's Leash" "Ngamahu's Fire" "Tacati's Ire" "Vilenta's Propulsion" "Viridi's Lead" "Vruun's Aftermath"
+	BaseType == "Arakaali's Lust" "Arjun's Medal" "Bhatair's Vengeance" "Helbrym's Hide" "Kurgal's Leash" "Ngamahu's Fire" "Romira's Requital" "Tacati's Ire" "Vilenta's Propulsion" "Viridi's Lead" "Vruun's Aftermath"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
@@ -3737,7 +3739,7 @@ Show # $type->currency $tier->s !apex_stier
 
 Show # %H8 $type->currency $tier->a !currency_a
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Ancient Infuser" "Blazing Flux" "Chilling Flux" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Olroth's Crest of the Sun" "Orb of Annulment" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Preserved Collarbone" "Preserved Cranium" "Protective Alloy" "Shattered Triskelion" "Sovereign Alloy" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Armourer's Infuser" "Void Flux" "Warding Starlit Ore"
+	BaseType == "Ancient Infuser" "Blazing Flux" "Chilling Flux" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Olroth's Crest of the Sun" "Orb of Annulment" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Preserved Collarbone" "Preserved Cranium" "Protective Alloy" "Revered Starlit Ore" "Shattered Triskelion" "Sovereign Alloy" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Armourer's Infuser" "Void Flux" "Warding Starlit Ore"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -3748,7 +3750,7 @@ Show # %H8 $type->currency $tier->a !currency_a
 
 Show # %H7 $type->currency $tier->b !currency_b
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Adaptive Alloy" "Chaos Orb" "Crackling Flux" "Cyclonic Alloy" "Expansive Alloy" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Exalted Orb" "Liquid Verisium" "Mystic Alloy" "Orb of Chance" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Prismatic Alloy" "Revered Starlit Ore" "Runic Alloy" "Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Venerable Starlit Ore" "Veridical Starlit Ore" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
+	BaseType == "Adaptive Alloy" "Chaos Orb" "Crackling Flux" "Cyclonic Alloy" "Expansive Alloy" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Exalted Orb" "Liquid Verisium" "Mystic Alloy" "Orb of Chance" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Prismatic Alloy" "Runic Alloy" "Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Venerable Starlit Ore" "Veridical Starlit Ore" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -3758,7 +3760,7 @@ Show # %H7 $type->currency $tier->b !currency_b
 
 Show # %H6 $type->currency $tier->c !currency_c
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Blacksmith's Whetstone" "Chance Shard" "Exalted Orb" "Exceptional Verisium" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Jeweller's Orb" "Greater Regal Orb" "Orb of Alchemy" "Preserved Jawbone" "Preserved Rib" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Vaal Orb" "Vaal Siphoner"
+	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Blacksmith's Whetstone" "Chance Shard" "Exalted Orb" "Exceptional Verisium" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Jeweller's Orb" "Greater Regal Orb" "Orb of Alchemy" "Preserved Jawbone" "Preserved Rib" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Vaal Arcanist's Infuser" "Vaal Orb" "Vaal Siphoner"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
@@ -3767,7 +3769,7 @@ Show # %H6 $type->currency $tier->c !currency_c
 
 Show # %H5 $type->currency $tier->d !currency_d
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Artificer's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Orb of Augmentation" "Orb of Transmutation" "Regal Orb" "Thaumaturgic Flux (Level 12)" "Vaal Arcanist's Infuser" "Vorana's Crest of the Scythe"
+	BaseType == "Artificer's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Orb of Augmentation" "Orb of Transmutation" "Regal Orb" "Thaumaturgic Flux (Level 12)" "Vorana's Crest of the Scythe"
 	SetFontSize 32
 	SetTextColor 205 205 205 255
 	SetBorderColor 130 130 130 255
@@ -3982,7 +3984,7 @@ Show # $type->currency->essence $tier->s !apex_stier
 
 Show # %H8 $type->currency->essence $tier->a !currency_a
 	Class == "Stackable Currency"
-	BaseType == "Bloodbound Essence" "Essence of Abrasion" "Essence of Hysteria" "Essence of Insanity" "Essence of Opulence" "Essence of the Breach" "Essence of the Infinite" "Essence of the Sanguar" "Lesser Essence of Ruin" "Perfect Essence of Battle" "Perfect Essence of Haste"
+	BaseType == "Bloodbound Essence" "Essence of Abrasion" "Essence of Hysteria" "Essence of Insanity" "Essence of Opulence" "Essence of the Breach" "Essence of the Sanguar" "Greater Essence of Opulence" "Lesser Essence of Ruin" "Perfect Essence of Battle" "Perfect Essence of Haste"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -3993,7 +3995,7 @@ Show # %H8 $type->currency->essence $tier->a !currency_a
 
 Show # %H7 $type->currency->essence $tier->b !currency_b
 	Class == "Stackable Currency"
-	BaseType == "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Haste" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of the Abyss" "Essence of the Body" "Greater Essence of Haste" "Greater Essence of Opulence" "Greater Essence of Ruin" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Seeking" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Enhancement" "Perfect Essence of Grounding" "Perfect Essence of Opulence" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Grounding" "Essence of Haste" "Essence of Insulation" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Greater Essence of Haste" "Greater Essence of Ruin" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Enhancement" "Perfect Essence of Grounding" "Perfect Essence of Opulence" "Perfect Essence of the Mind"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -4003,7 +4005,7 @@ Show # %H7 $type->currency->essence $tier->b !currency_b
 
 Show # %H6 $type->currency->essence $tier->c !currency_c
 	Class == "Stackable Currency"
-	BaseType == "Essence of Grounding" "Essence of Ice" "Essence of Insulation" "Essence of Thawing" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Infinite" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Ice" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Perfect Essence of Alacrity" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body"
+	BaseType == "Essence of Alacrity" "Essence of Flames" "Essence of Ice" "Essence of Thawing" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Infinite" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Perfect Essence of Alacrity" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
@@ -4012,7 +4014,7 @@ Show # %H6 $type->currency->essence $tier->c !currency_c
 
 Show # %H5 $type->currency->essence $tier->d !currency_d
 	Class == "Stackable Currency"
-	BaseType == "Greater Essence of Electricity" "Greater Essence of Ice" "Greater Essence of the Body" "Greater Essence of the Mind" "Lesser Essence of Insulation" "Lesser Essence of the Mind"
+	BaseType == "Greater Essence of Alacrity" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Ice" "Greater Essence of the Body" "Greater Essence of the Mind"
 	SetFontSize 32
 	SetTextColor 205 205 205 255
 	SetBorderColor 130 130 130 255
@@ -4071,7 +4073,7 @@ Show # $type->currency->omen $tier->s !apex_stier
 
 Show # %H8 $type->currency->omen $tier->a !currency_a
 	Class == "Omen"
-	BaseType == "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Answered Prayers" "Omen of Catalysing Exaltation" "Omen of Corruption" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Uhtred's Saga"
+	BaseType == "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Answered Prayers" "Omen of Catalysing Exaltation" "Omen of Corruption" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Uhtred's Saga" "Vorana's Saga"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -4082,7 +4084,7 @@ Show # %H8 $type->currency->omen $tier->a !currency_a
 
 Show # %H7 $type->currency->omen $tier->b !currency_b
 	Class == "Omen"
-	BaseType == "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of Greater Exaltation" "Omen of Putrefaction" "Omen of Resurgence" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Vorana's Saga"
+	BaseType == "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of Putrefaction" "Omen of Resurgence" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -4092,7 +4094,7 @@ Show # %H7 $type->currency->omen $tier->b !currency_b
 
 Show # %H6 $type->currency->omen $tier->c !currency_c
 	Class == "Omen"
-	BaseType == "Omen of the Liege"
+	BaseType == "Omen of Greater Exaltation" "Omen of the Liege"
 	SetFontSize 38
 	SetTextColor 225 250 248 255
 	SetBorderColor 60 200 190 255
@@ -4170,7 +4172,7 @@ Show # $type->uniques $tier->checkme_t0 !value_checkme
 	MinimapIcon 0 Blue Star
 Show # $type->uniques $tier->checkme_t1 !value_checkme
 	Rarity Unique
-	BaseType == "Diamond" "Garment" "Runemastered Explorer Armour" "Runemastered Knight Armour" "Runemastered Silk Robe" "Runemastered Torment Club" "Silk Robe" "Wide Belt"
+	BaseType == "Diamond" "Garment" "Runemastered Explorer Armour" "Runemastered Knight Armour" "Runemastered Silk Robe" "Runemastered Torment Club" "Wide Belt"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
@@ -4180,7 +4182,7 @@ Show # $type->uniques $tier->checkme_t1 !value_checkme
 	MinimapIcon 1 Blue Star
 Show # $type->uniques $tier->checkme_t2 !value_checkme
 	Rarity Unique
-	BaseType == "Moulded Mitts" "Runemastered Leather Vest" "Runemastered Rusted Greathelm"
+	BaseType == "Moulded Mitts" "Runemastered Leather Vest" "Runemastered Rusted Greathelm" "Silk Robe"
 	SetFontSize 40
 	SetTextColor 255 250 220 255
 	SetBorderColor 235 200 60 255
@@ -4482,7 +4484,7 @@ Show # $type->fragments->generic $tier->value_s !value_s
 	PlayEffect Red
 	MinimapIcon 0 Red Hexagon
 Show # $type->fragments->generic $tier->s !apex_stier
-	BaseType == "Ancient Crisis Fragment" "Breachlord Sac" "Breachstone" "Delirium Tablet" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Origin Spark" "Raven's Reflection" "Sevira's Second Signet" "Sevira's Third Signet" "Weathered Crisis Fragment"
+	BaseType == "Ancient Crisis Fragment" "Breachlord Sac" "Breachstone" "Delirium Tablet" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Origin Spark" "Raven's Reflection" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Weathered Crisis Fragment"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 60 60 255
@@ -4492,7 +4494,7 @@ Show # $type->fragments->generic $tier->s !apex_stier
 	MinimapIcon 0 Red Hexagon
 
 Show # $type->fragments->generic $tier->a !fragments_a
-	BaseType == "Abyss Tablet" "An Audience with the King" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Irradiated Tablet" "Origin Cradle" "Ritual Tablet" "Sevira's First Signet" "The Triskelion Reforged" "Victorious Fate"
+	BaseType == "Abyss Tablet" "An Audience with the King" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Irradiated Tablet" "Origin Cradle" "Ritual Tablet" "The Triskelion Reforged" "Victorious Fate"
 	SetFontSize 42
 	SetTextColor 255 248 240 255
 	SetBorderColor 255 140 30 255
